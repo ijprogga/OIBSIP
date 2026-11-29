@@ -1,3 +1,4 @@
+
 /* Basic page settings */
 
 * {
@@ -40,9 +41,9 @@ header {
 }
 
 .nav-links {
-    <a href="#testimonials">Reviews</a>
     display: flex;
-    gap: 30px;
+    align-items: center;
+    gap: 40px;
 }
 
 .nav-links a {
@@ -723,6 +724,16 @@ html {
     .testimonials-container {
         grid-template-columns: 1fr;
     }
+
+    .testimonial-heading h2 {
+        font-size: 30px;
+    }
+}.demo-note {
+    text-align: center;
+    color: #657064;
+    font-size: 13px;
+    margin-top: 30px;
+}
 
     .testimonial-heading h2 {
         font-size: 30px;
