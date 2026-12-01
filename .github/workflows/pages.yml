@@ -33,7 +33,7 @@ jobs:
       - name: Upload portfolio
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./OIBSIP/WebDev-L2-PersonalPortfolio
+          path: ./WebDev-L2-PersonalPortfolio
 
       - name: Deploy to GitHub Pages
         id: deployment
